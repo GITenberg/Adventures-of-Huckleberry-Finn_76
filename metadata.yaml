@@ -29,11 +29,7 @@ creator:
     url: http://www.gutenberg.org/2009/agents/53
     wikipedia: http://en.wikipedia.org/wiki/Mark_Twain
 description: 'Wikipedia: http://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn'
-edition_identifiers:
-  edition_id: http://www.gutenberg.org/ebooks/76#Adventures-of-Huckleberry-Finn
-gutenberg_bookshelf:
-- Banned Books from Anne Haight's list
-- Best Books Ever Listings
+edition_identifiers: 
 gutenberg_issued: '2004-06-29'
 gutenberg_type: Text
 identifiers:
